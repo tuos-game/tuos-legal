@@ -1,12 +1,13 @@
 <!doctype html>
 <html lang="ru">
 <head>
-  <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="color-scheme" content="dark">
-  <title>TUOS — Юридические документы</title>
-  <meta name="description" content="Юридические документы и контакты игры TUOS — The Universe of Speed.">
-  <style>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="dark">
+<meta name="robots" content="noindex">
+<title>TUOS — Юридические документы</title>
+<meta name="description" content="Юридические документы и контакты игры TUOS.">
+<style>
     :root {color-scheme:dark; font-family:system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif; background:#0a101c; color:#e7eefb;}
     * {box-sizing:border-box;}
     body {margin:0; min-height:100vh; display:flex; flex-direction:column; background:radial-gradient(ellipse at 75% 0%,#142b40 0%,transparent 55%),#0a101c;}
@@ -25,27 +26,41 @@
     a {color:#a0eaff;text-underline-offset:3px;overflow-wrap:anywhere;}
     a:focus-visible {outline:2px solid #a0eaff;outline-offset:4px;}
     footer p {margin:8px 0;}
-  </style>
+  
+    main {margin:0 auto;}
+    nav {display:flex;flex-wrap:wrap;gap:16px;margin-top:22px;font-size:.95rem;}
+    article {line-height:1.75;}
+    article h2 {font-size:1.24rem;margin:30px 0 8px;color:#d9eafa;}
+    article ul {padding-left:23px;}
+    .notice {background:#13253a;border:1px solid #375571;border-radius:12px;padding:14px 18px;color:#c7e4f7;}
+    .notice p {margin:0;}
+    .docs a {font-weight:600;}
+    .docs li:hover {border-color:#6aabc2;}
+    .meta {font-size:.9rem;color:#b5c8dc;}
+    @media (max-width:480px) {main {padding:32px 0;} header {padding-bottom:22px;} .docs li {padding:16px;}}
+</style>
 </head>
 <body>
-  <main>
-    <header>
-      <p class="brand">TUOS</p>
-      <p class="subtitle">THE UNIVERSE OF SPEED</p>
-    </header>
-    <section aria-labelledby="documents">
-      <h1 id="documents">Юридические документы</h1>
-      <p class="muted">Игра готовится к релизу. Документы будут опубликованы после завершения проверки.</p>
-      <ul class="docs">
-        <li><strong>Политика конфиденциальности</strong><span class="status">Готовится</span></li>
-        <li><strong>Пользовательское соглашение</strong><span class="status">Готовится</span></li>
-      </ul>
-    </section>
-    <footer>
-      <p class="muted">Техническая поддержка</p>
-      <p><a href="mailto:tuos.help@mail.ru">tuos.help@mail.ru</a></p>
-      <p class="muted">© 2026 TUOS</p>
-    </footer>
-  </main>
+<main>
+<header>
+<p class="brand">TUOS</p>
+<p class="subtitle">THE UNIVERSE OF SPEED</p>
+
+</header>
+<section aria-labelledby="documents">
+<h1 id="documents">Юридические документы</h1>
+<p class="muted">Мобильная игра TUOS для Android. Предварительная возрастная маркировка — 12+.</p>
+<aside class="notice"><p>Игра готовится к релизу. Ниже доступны предрелизные редакции документов для ознакомления. Окончательные условия будут опубликованы перед выходом игры.</p></aside>
+<ul class="docs">
+<li><a href="privacy.html">Политика конфиденциальности</a><span class="status">Предрелизная редакция</span></li>
+<li><a href="terms.html">Пользовательское соглашение</a><span class="status">Предрелизная редакция</span></li>
+</ul>
+</section>
+<footer>
+<p class="muted">Техническая поддержка</p>
+<p><a href="mailto:tuos.help@mail.ru">tuos.help@mail.ru</a></p>
+<p class="muted">© 2026 TUOS</p>
+</footer>
+</main>
 </body>
 </html>
